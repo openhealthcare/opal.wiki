@@ -1,0 +1,19 @@
+This document outlines a high level roadmap for the OPAL project in an order that is non-indicative of importance (Alphabetical).
+
+## Alerts on Patient Patterns
+
+The ability to alert named users when patients matching certain criteria appear in the system.
+The initial use case for which being: "ALERT: Patient Y is eligible for participation in Study X"
+
+## PAS Integration
+
+Loading of demographic information from central hospital records.
+
+## Reporting Interface
+
+One of the Advantages of OPAL is the possibility space it opens up for research.
+It is anticipated that a query interface geared towards this use case rather than day-to-day process will follow.
+
+## Task Tracking
+
+Expanded ToDo/Task functionality with views to highlight pending/overdue tasks etc.
