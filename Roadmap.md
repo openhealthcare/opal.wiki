@@ -9,6 +9,12 @@ The initial use case for which being: "ALERT: Patient Y is eligible for particip
 
 Loading of demographic information from central hospital records.
 
+## Process shortcuts
+
+Ability to standardise and streamline the procedure of entering complex sequences. 
+
+c.f. https://github.com/openhealthcare/opal/issues/126
+
 ## Reporting Interface
 
 One of the Advantages of OPAL is the possibility space it opens up for research.
