@@ -14,6 +14,10 @@ Loading of demographic information from central hospital records.
 One of the Advantages of OPAL is the possibility space it opens up for research.
 It is anticipated that a query interface geared towards this use case rather than day-to-day process will follow.
 
+## Tablet interface
+
+Optimise the interface for tablet usage.
+
 ## Task Tracking
 
 Expanded ToDo/Task functionality with views to highlight pending/overdue tasks etc.
