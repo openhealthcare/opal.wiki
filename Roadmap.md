@@ -19,5 +19,5 @@ It is anticipated that a query interface geared towards this use case rather tha
 Expanded ToDo/Task functionality with views to highlight pending/overdue tasks etc.
 
 c.f.
-https://github.com/openhealthcare/opal/issues/93
-https://github.com/openhealthcare/opal/issues/123
+* https://github.com/openhealthcare/opal/issues/93
+* https://github.com/openhealthcare/opal/issues/123
