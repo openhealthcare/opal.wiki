@@ -13,6 +13,7 @@ subrecord fields
 * display
   * in table
   * in modal
+  * sorting
 
 adding new records
 * workflow
@@ -32,5 +33,6 @@ visibility of records
 when are records visible?
 
 deployment name
+(Passed through from [settings](https://github.com/openhealthcare/opal/blob/master/opal/views.py#L226))
 
 stylesheets
