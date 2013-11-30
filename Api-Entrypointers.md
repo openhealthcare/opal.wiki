@@ -15,6 +15,9 @@ subrecord fields
   * in modal
   * sorting
 
+    This is implemented as a _sort attribute on the model.
+    https://github.com/openhealthcare/elcid/blob/master/elcid/models.py#L45
+
 adding new records
 * workflow
 * UI
