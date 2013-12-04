@@ -30,7 +30,7 @@ tagging
 
 discharge
  * Custom discharge workflow
-   Implementations can include their own Angular application files indicated in settings []
+   Implementations can include their own Angular application files indicated in [settings](https://github.com/openhealthcare/opal/blob/master/opal/views.py#L227)
 
 visibility of records
 
