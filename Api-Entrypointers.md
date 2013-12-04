@@ -29,7 +29,8 @@ tagging
 * should these be in the database?
 
 discharge
-??
+ * Custom discharge workflow
+   Implementations can include their own Angular application files indicated in settings []
 
 visibility of records
 
