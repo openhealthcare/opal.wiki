@@ -39,4 +39,7 @@ when are records visible?
 deployment name
 (Passed through from [settings](https://github.com/openhealthcare/opal/blob/master/opal/views.py#L226))
 
-stylesheets
+Brand 
+* stylesheets
+* Brand name 
+  Comes from OPAL_BRAND_NAME [setting](https://github.com/openhealthcare/elcid/blob/master/elcid/settings.py#L211)
