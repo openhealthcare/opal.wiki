@@ -7,3 +7,7 @@ Registering pager &tc numbers
 ## Offline access
 
 For hospital areas without WIFI.
+
+## Disease risk maps
+
+Recognition of specific disease risks in relation to specific countries of travel
