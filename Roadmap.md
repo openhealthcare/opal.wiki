@@ -52,6 +52,13 @@ c.f.
 * https://github.com/openhealthcare/opal/issues/93
 * https://github.com/openhealthcare/opal/issues/123
 
+## Taxonomise Coded entries
+
+If we had standard taxonomies, we could have hierarchies !
+
+c.f. 
+* https://github.com/openhealthcare/elcid/issues/447
+
 ## Ward Round Scheduling 
 
 Calendar based appointments system that auto-generates lists based on date for particular consultants/teams.
