@@ -1,5 +1,9 @@
 This document outlines a high level roadmap for the OPAL project in an order that is non-indicative of importance (Alphabetical).
 
+## Activity Streams
+
+Subscribe to a particular team, as a consultant, automatically be notified of updates to patients under your care.
+
 ## Appointments & Scheduling 
 
 For clinics and individual review appointments
