@@ -1,12 +1,5 @@
 This document outlines a high level roadmap for the OPAL project in an order that is non-indicative of importance (Alphabetical).
 
-## Alerts on Patient Patterns
-
-The ability to alert named users when patients matching certain criteria appear in the system.
-The initial use case for which being: "ALERT: Patient Y is eligible for participation in Study X"
-
-c.f. CEDAR / DDD
-
 ## Appointments & Scheduling 
 
 For clinics and individual review appointments
