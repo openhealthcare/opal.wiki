@@ -39,10 +39,6 @@ Internally this has been implemented as opal-referral - the next step is externa
 
 Expanded ToDo/Task functionality with views to highlight pending/overdue tasks etc.
 
-c.f.
-* https://github.com/openhealthcare/opal/issues/93
-* https://github.com/openhealthcare/opal/issues/123
-
 ## Taxonomise Coded entries
 
 If we had standard taxonomies, we could have hierarchies !
