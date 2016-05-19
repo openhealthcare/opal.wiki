@@ -20,10 +20,6 @@ Recognition of specific disease risks in relation to specific countries of trave
 
 Templates for best practice pathways through a service - e.g. everyone who comes into this clinic gets HIV tested.
 
-## Guidelines
-
-Inline guidelines either local or national linked to either diagnoses or treatments
-
 ## Offline access
 
 For hospital areas without WIFI.
