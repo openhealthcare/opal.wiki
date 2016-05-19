@@ -46,6 +46,3 @@ c.f.
 ## Taxonomise Coded entries
 
 If we had standard taxonomies, we could have hierarchies !
-
-c.f. 
-* https://github.com/openhealthcare/elcid/issues/447
