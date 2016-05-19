@@ -35,10 +35,6 @@ Notifications to accept/refuse people from this service.
 
 Internally this has been implemented as opal-referral - the next step is external referrals
 
-## Tablet interface
-
-Optimise the interface for tablet usage.
-
 ## Task Tracking
 
 Expanded ToDo/Task functionality with views to highlight pending/overdue tasks etc.
