@@ -35,6 +35,10 @@ Notifications to accept/refuse people from this service.
 
 Internally this has been implemented as opal-referral - the next step is external referrals
 
+## Search Backends
+
+Integration with third party search backends. Some of the plumbing for this is done, but we haven't implemented e.g. ElasticSearch yet.
+
 ## Task Tracking
 
 Expanded ToDo/Task functionality with views to highlight pending/overdue tasks etc.
